@@ -1,0 +1,56 @@
+{
+ "model": {
+  "backbone": "gdn2",
+  "depth": 8,
+  "dim": 1024,
+  "heads": 16,
+  "ffn_mult": 4.0,
+  "latent_channels": 48,
+  "latent_hw": [
+   10,
+   15
+  ],
+  "input_hidden": 256,
+  "input_embed_dim": 128,
+  "shift": 3.0,
+  "gdn2_heads": 16,
+  "gdn2_head_dim": 128,
+  "state_clamp": 0.0,
+  "mamba2_state": 128,
+  "mamba2_head_dim": 64,
+  "registers": 0,
+  "read_blocks": [],
+  "register_read_dim": 256,
+  "register_read_heads": 8,
+  "window": 48,
+  "chunk_ticks": 1
+ },
+ "data": "corpus",
+ "segments": "corpus/segments.json",
+ "seed": 0,
+ "clip_lengths": [
+  48,
+  192,
+  768,
+  1536
+ ],
+ "clip_length_weights": [
+  1,
+  1,
+  1,
+  1
+ ],
+ "ticks_per_gpu": 1536,
+ "accumulate": 1,
+ "clean_prefix": true,
+ "shift": 3.0,
+ "lr": 0.0002,
+ "weight_decay": 0.01,
+ "grad_clip": 1.0,
+ "ema": 0.999,
+ "workers": 6,
+ "checkpoint_every": 5000,
+ "out": "runs/pretrained-gdn2",
+ "grad_checkpoint": true,
+ "updates": 120000
+}

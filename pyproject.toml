@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pokeworld"
+version = "1.0.0"
+description = "PokéWorld video world models for an hours-long role-playing game, and the PokéLogic benchmark"
+readme = "README.md"
+license = "LicenseRef-PokeWorld-Research"
+license-files = ["LICENSE"]
+requires-python = "==3.11.*"
+dependencies = [
+  "torch==2.12.0",
+  "triton==3.7.0",
+  "numpy==2.4.6",
+  "einops",
+  "safetensors",
+  "scipy==1.17.1",
+  "diffusers==0.39.0",
+  "fla-core==0.5.1",
+  "flash-linear-attention==0.5.1",
+  "taehv @ git+https://github.com/madebyollin/taehv@e589fdd",
+  "mgba==0.10.2",
+  "pillow",
+  "huggingface_hub",
+  "dion @ git+https://github.com/microsoft/dion@71dc64f",
+]
+
+[tool.setuptools.packages.find]
+include = ["pokeworld*", "pokelogic*"]
+
+[tool.setuptools.package-data]
+pokeworld = ["kernels.json"]
+pokelogic = ["specs/*.json"]

@@ -1,0 +1,17 @@
+PokéWorld Research License
+
+Copyright (c) 2026 the PokéWorld authors
+
+This license covers the code in this repository, the model weights (huggingface.co/sisyphm/pokeworld) and the
+recordings (huggingface.co/datasets/sisyphm/pokeworld-recordings), together "the Materials".
+
+1. You may use, copy, modify and share the Materials for non-commercial research and educational purposes only.
+2. Commercial use of any kind is not permitted, including use in or for a product or service.
+3. Copies and modified versions must keep this license and the copyright notice, under the same terms.
+4. Pokémon and Pokémon Emerald are trademarks and copyrighted works of Nintendo, Game Freak and The Pokémon
+   Company. This project is not affiliated with or endorsed by them and grants no rights to their works. The
+   Materials include no game ROM and no game frames.
+   pokeworld/backbones/ssd_kernels/ is from mamba_ssm under the Apache License 2.0 (its own LICENSE file). The
+   Gated DeltaNet-2 kernel is not included; it is under the NVIDIA Source Code License-NC.
+5. THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR
+   ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE MATERIALS.

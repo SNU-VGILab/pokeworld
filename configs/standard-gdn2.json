@@ -1,0 +1,30 @@
+{
+ "data": "data",
+ "segments": "recordings/annotations/segments.json",
+ "seed": 0,
+ "clip_lengths": [
+  48,
+  192,
+  768,
+  1536
+ ],
+ "clip_length_weights": [
+  1,
+  1,
+  1,
+  1
+ ],
+ "ticks_per_gpu": 1536,
+ "accumulate": 1,
+ "clean_prefix": true,
+ "shift": 3.0,
+ "lr": 0.0002,
+ "weight_decay": 0.01,
+ "grad_clip": 1.0,
+ "ema": 0.999,
+ "workers": 6,
+ "checkpoint_every": 5000,
+ "out": "runs/standard-gdn2",
+ "grad_checkpoint": true,
+ "updates": 145000
+}
